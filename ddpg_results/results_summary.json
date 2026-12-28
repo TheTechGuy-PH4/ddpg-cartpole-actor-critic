@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "artifact_source_commit": "a3868c38d38b28bb4dff2f00175a5a1f446dfc7d",
+  "basis": "Recomputed from archived arrays; no fresh training or evaluation",
+  "standard_deviation_ddof": 0,
+  "training": [
+    {
+      "seed": 0,
+      "episodes": 300,
+      "first_20_mean": 367.4191303253174,
+      "last_50_mean": 968.44490234375,
+      "final_episode_return": 961.0098876953125
+    },
+    {
+      "seed": 1,
+      "episodes": 300,
+      "first_20_mean": 327.6754608154297,
+      "last_50_mean": 930.8189392089844,
+      "final_episode_return": 996.917236328125
+    },
+    {
+      "seed": 2,
+      "episodes": 300,
+      "first_20_mean": 340.859806060791,
+      "last_50_mean": 935.6877795410156,
+      "final_episode_return": 987.9253540039062
+    }
+  ],
+  "evaluation": {
+    "environment_seed": 10,
+    "training_seed_inferred_from_main": 2,
+    "provenance_note": "main() evaluates the last trained agent; no original run manifest binds these arrays to a checkpoint",
+    "episodes": 10,
+    "mean": 999.4889770507813,
+    "std": 0.1522389618852973,
+    "min": 999.1378784179688,
+    "max": 999.624755859375,
+    "returns": [
+      999.6156005859375,
+      999.614990234375,
+      999.1378784179688,
+      999.362060546875,
+      999.5717163085938,
+      999.6017456054688,
+      999.624755859375,
+      999.3878784179688,
+      999.4083251953125,
+      999.5648193359375
+    ]
+  },
+  "checks": {
+    "finite_and_expected_shapes": true,
+    "training_mean_matches": true,
+    "training_std_matches": true
+  },
+  "artifact_sha256": {
+    "train_returns_seed0.npy": "2efbecb63e9c7ace038aa7f4c9004aacd67276a92d333c593deb12f138d069ba",
+    "train_returns_seed1.npy": "4c38040fd391a56a89fc446d6bc5cccf0608892d0b32828147e029d4bc6a88a4",
+    "train_returns_seed2.npy": "a67e5edf1f3fa2dff68dd99903351a6e7a4b174a8fd9e61dd6e73d25ff702133",
+    "train_mean.npy": "05d69b28dd24ac62ceac37dc4cf3b6bf3017917361895ac63bf149c7eca78f9f",
+    "train_std.npy": "d50ea6b910230f35e5fd3fb53a1b3768130c937f9c6ce0ac6097dbaa80ea65e9",
+    "eval_returns_seed10.npy": "92cb57f6a507574940e28f679882b103020362f377062cc2a76820a84d07e2b2"
+  }
+}
